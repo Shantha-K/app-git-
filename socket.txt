@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-echo"my name is nivi and i am from barguru!!!!!!"
+echo"my name is nivi and i am from barguru!!!!!!cand now i am in bangalore"
 =======
 echo"my name is nivi"
 >>>>>>> parent of acfd177 (nivi commit 2)
