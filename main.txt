@@ -1,1 +1,2 @@
 echo"hiiiiiiii"
+echo"hi"
